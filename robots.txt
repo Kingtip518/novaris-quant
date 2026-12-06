@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kingtip518.github.io/novaris-quant/sitemap.xml
